@@ -1,0 +1,2 @@
+Gmagick or imagick
+Redis
